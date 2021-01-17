@@ -4,7 +4,7 @@
 
 This Wiki is a site that explains the Android application **Medoly Twitter Plugin**.
 
-## Summary =====
+## Summary
 
 **Medoly Twitter Plugin** is an Android app to tweet the playing media information on [Medoly](https://play.google.com/store/apps/details?id=com.wa2c.android.medoly) for [Twitter](https://twitter.com/) .
 
