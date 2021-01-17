@@ -1,3 +1,3 @@
 # Privacy Policy
 
-See [[Privacy-Policy-ja|Japanese page]]
+See [[Japanese page|Privacy-Policy-ja]]
