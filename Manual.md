@@ -1,3 +1,3 @@
 # Manual
 
-See [[Manual-ja|Japanese page]].
+See [[Japanese page|Manual-ja]].
