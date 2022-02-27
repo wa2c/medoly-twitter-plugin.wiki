@@ -1,5 +1,10 @@
 # History
 
+2022-02-27 Ver. 2.6.0
+  * Change API Level to 31
+  * Change background behaviors
+  * Update libraries
+
 2021-01-17 Ver. 2.5.1
 
   * Change API Level to 30
